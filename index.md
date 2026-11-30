@@ -49,15 +49,14 @@ locked:
 ---
 
 Hi! I'm Thomas, a freshman at [Stanford Online High School](https://ohs.stanford.edu/)
-(Class of 2030) and a proud Californian. I do competition math and run the San Francisco
-Math Initiative, which I founded to organize the [San Francisco Math Open](https://sfmathopen.org/)
-and [San Francisco Math Academy](https://sfmathacademy.com/). Online, I go by MathCosine.
+(Class of 2030) and a proud Californian. I do a lot of math: I compete, and I run the
+San Francisco Math Initiative, which I started to put on the
+[San Francisco Math Open](https://sfmathopen.org/) and [San Francisco Math Academy](https://sfmathacademy.com/).
 
-My favorite area of math is discrete math, my favorite class is real analysis, and my go-to
-trick for geometry is complex bashing. I'm also into physics and machine learning, and I'm doing
-independent research on neural network models for climate prediction. I keep a
-[blog](https://artofproblemsolving.com/community/c4146707) on Art of Problem Solving, too.
+I like discrete math best, and real analysis is my favorite class. For geometry, I'll complex
+bash whenever I can. Lately I've been working on neural network models for climate prediction
+on my own, and I have a [blog](https://artofproblemsolving.com/community/c4146707) on AoPS.
 
-Outside of math, I like Science Bowl, science fiction, Latin, and Japanese, along with sushi and
-cats. My newfound hobby is listening to TWICE, and my current favorite song is
+Outside of math, I like physics, Science Bowl, sci-fi, sushi, and cats. I also like Latin and
+Japanese, which is a strange pair. I recently got into TWICE, and my favorite song right now is
 *Cupid (Twin Ver.)* by FIFTY FIFTY.
