@@ -49,14 +49,18 @@ locked:
 ---
 
 Hi! I'm Thomas, a freshman at [Stanford Online High School](https://ohs.stanford.edu/)
-(Class of 2030) and a proud Californian. I do a lot of math: I compete, and I run the
-San Francisco Math Initiative, which I started to put on the
-[San Francisco Math Open](https://sfmathopen.org/) and [San Francisco Math Academy](https://sfmathacademy.com/).
+(Class of 2030) and a proud Californian, and I spend a lot of my time doing math, whether
+that's competing or running the San Francisco Math Initiative, which I started to put on the
+[San Francisco Math Open](https://sfmathopen.org/) and the [San Francisco Math Academy](https://sfmathacademy.com/).
 
-I like discrete math best, and real analysis is my favorite class. For geometry, I'll complex
-bash whenever I can. Lately I've been working on neural network models for climate prediction
-on my own, and I have a [blog](https://artofproblemsolving.com/community/c4146707) on AoPS.
+I like discrete math the most and real analysis is my favorite class, though when it comes to
+geometry I'll complex bash pretty much anything that lets me, and lately I've been working on
+neural network models for climate prediction on my own while also keeping a
+[blog](https://artofproblemsolving.com/community/c4146707) on AoPS.
 
-Outside of math, I like physics, Science Bowl, sci-fi, sushi, and cats. I also like Latin and
-Japanese, which is a strange pair. I recently got into TWICE, and my favorite song right now is
-*Cupid (Twin Ver.)* by FIFTY FIFTY.
+Outside of math I like physics, Science Bowl, sci-fi, sushi, and cats, and I also like Latin
+and Japanese even though they're kind of a strange pair; I recently got into TWICE too, but
+my favorite song right now is *Cupid (Twin Ver.)* by FIFTY FIFTY.
+
+If real analysis has taught me anything, it's that between any two points there's always
+another one, so maybe there's always a little further to go...
