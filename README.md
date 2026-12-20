@@ -1,7 +1,10 @@
-### Thomas Ni
+A personal website. Everything on it is password-protected: the pages, images, files and the
+site source are stored encrypted in `vault/`, and the pages here only ask for the password.
 
-Student at Stanford Online High School · Founder of the San Francisco Math Initiative
+To edit it, unpack the source with the password, change it, rebuild, and pack again:
 
-Website: **[mathcosine.github.io](https://mathcosine.github.io/)**
-
-<sub>Notes to self on editing the site: [HOW-TO-EDIT.md](HOW-TO-EDIT.md)</sub>
+```
+node tools/vault.mjs unpack <password> . ../site-source
+cd ../site-source && jekyll build -d ../site-built && cd -
+node tools/vault.mjs pack <password> ../site-built ../site-source <out>
+```

@@ -130,7 +130,8 @@
   }
 
   function hookForms() {
-    document.querySelectorAll('.locked form.unlock').forEach(function (form) {
+    document.querySelectorAll('.locked form.unlock:not([data-hooked])').forEach(function (form) {
+      form.dataset.hooked = '1';
       var box = form.closest('.locked');
       var input = form.querySelector('input[type="password"]');
       var button = form.querySelector('button');
@@ -160,14 +161,21 @@
         }
       });
     });
-    document.addEventListener('click', function (e) {
-      if (e.target.closest('.lock-again')) { forget(); location.reload(); }
-    });
   }
 
-  window.MC = { unlock: unlock, saved: saved, remember: remember, forget: forget, render: render, typeset: typeset };
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('.lock-again')) { forget(); location.reload(); }
+  });
 
-  hookForms();
-  var known = saved();
-  if (known.length) openAll(known);
+  // wire up whatever locked blocks are on the page now
+  function init() {
+    hookForms();
+    var known = saved();
+    if (known.length) openAll(known);
+  }
+
+  window.MC = { unlock: unlock, saved: saved, remember: remember, forget: forget, render: render, typeset: typeset, init: init };
+
+  // on the password-protected site, vault.js calls init() once the page is unscrambled
+  if (!document.querySelector('.vault')) init();
 })();

@@ -1,10 +1,10 @@
 /* ─────────────────────────────────────────
-   Thomas Ni — personal site
+   personal site
    colors and fonts live up here
    ───────────────────────────────────────── */
 
 :root {
-  --accent: #8c1515;        /* stanford cardinal: top line, links, years, buttons */
+  --accent: #8c1515;        /* cardinal red: top bar, links, years, buttons */
   --accent-dark: #6e1010;
   --ink: #24292f;
   --muted: #5c6670;
@@ -200,6 +200,16 @@ main > section + section { margin-top: 56px; }
 .to-top::before { content: "↑ "; }
 .to-top.is-shown { opacity: 1; pointer-events: auto; transform: none; }
 .to-top:hover { text-decoration: none; background: var(--accent-dark); }
+
+/* ── the password screen in front of the whole site ── */
+
+.vault-body { min-height: 100vh; display: grid; place-items: center; margin: 0; padding: 16px; background: #fff; }
+.vault-body .vault { width: min(380px, 100%); visibility: hidden; text-align: center; }
+.vault-body.is-ready .vault { visibility: visible; }
+.vault .icon { width: 30px; height: 30px; margin: 0 auto 18px; color: var(--accent); display: block; }
+.vault .unlock-row { max-width: none; }
+.vault .unlock-msg { text-align: left; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
 /* ── narrow screens ── */
 
